@@ -1,0 +1,116 @@
+/* ====================================
+   ABOUT HERO – Strong & Professional
+   ==================================== */
+
+.about-hero {
+  padding: 180px 20px 140px;
+  background: linear-gradient(rgba(0, 31, 63, 0.82), rgba(0, 31, 63, 0.92)),
+              url('https://www.nouryon.com/globalassets/nouryon/5.-news--events/media-releases/renmatix-1.jpg')
+              center/cover no-repeat;
+  background-color: #001f3f; /* Fallback navy */
+  color: #ffffff;
+  text-align: center;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional subtle overlay for better text contrast */
+.about-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.3) 100%);
+  pointer-events: none;
+}
+
+.about-hero__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.about-hero__title {
+  font-size: 3.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.about-hero__lead {
+  font-size: 1.6rem;
+  font-weight: 500;
+  max-width: 900px;
+  margin: 0 auto 30px;
+  opacity: 0.95;
+  color: #f8fafc;
+}
+
+.about-hero__description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.9;
+  color: #e2e8f0;
+}
+
+/* Add a subtle accent line */
+.about-hero__title::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #fbbf24;
+  margin: 25px auto 0;
+  border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 140px 20px 100px;
+    min-height: 70vh;
+  }
+
+  .about-hero__title {
+    font-size: 3rem;
+  }
+
+  .about-hero__lead {
+    font-size: 1.4rem;
+  }
+  
+  .about-hero__description {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 120px 20px 80px;
+    min-height: 60vh;
+  }
+
+  .about-hero__title {
+    font-size: 2.5rem;
+  }
+
+  .about-hero__lead {
+    font-size: 1.2rem;
+  }
+  
+  .about-hero__description {
+    font-size: 1rem;
+  }
+}

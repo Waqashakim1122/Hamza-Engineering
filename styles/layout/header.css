@@ -1,0 +1,165 @@
+
+/* ============================================
+   HEADER - CLEAN SINGLE BAR DESIGN
+   ============================================ */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header__main {
+  background: linear-gradient(135deg, #1e5a8e 0%, #134a7a 100%);
+  border-bottom: 4px solid #fbbf24;
+}
+
+.header__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+/* ============================================
+   BRANDING - LOGO + TEXT SIDE BY SIDE
+   ============================================ */
+
+.header__branding {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.header__branding:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.header__logo {
+  flex-shrink: 0;
+}
+
+.header__logo img {
+  display: block;
+  height: 70px;
+  width: 70px;
+  object-fit: contain;
+  filter: brightness(1.1) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.header__branding:hover .header__logo img {
+  transform: scale(1.05);
+}
+
+.header__company-name {
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 1200px) {
+  .header__container {
+    padding: 1rem 2rem;
+    gap: 2.5rem;
+  }
+
+  .header__company-name {
+    font-size: 1.5rem;
+  }
+
+  .header__logo img {
+    height: 60px;
+    width: 60px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header__container {
+    gap: 2rem;
+  }
+
+  .header__company-name {
+    font-size: 1.375rem;
+  }
+
+  .header__logo img {
+    height: 55px;
+    width: 55px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header__container {
+    padding: 0.875rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .header__branding {
+    gap: 1rem;
+  }
+
+  .header__company-name {
+    font-size: 1.125rem;
+  }
+
+  .header__logo img {
+    height: 48px;
+    width: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header__container {
+    padding: 0.875rem 1rem;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .header__branding {
+    gap: 0.875rem;
+  }
+
+  .header__company-name {
+    font-size: 1rem;
+  }
+
+  .header__logo img {
+    height: 44px;
+    width: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__company-name {
+    font-size: 0.9375rem;
+  }
+
+  .header__logo img {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header__branding,
+  .header__logo img {
+    transition: none;
+  }
+}

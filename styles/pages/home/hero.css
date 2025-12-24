@@ -1,0 +1,116 @@
+/* ====================================
+   HERO SECTION – Industrial & Professional (Inspired by sieheindustry.com & farfly.com)
+   ==================================== */
+
+.hero {
+  padding: 200px 20px 150px; /* Taller for impact, like example sites */
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), /* Darker overlay for readability on industrial images */
+              url('/images/hero-background.jpg') center/cover no-repeat; /* Use a factory/machine image */
+  color: #ffffff; /* White text for contrast */
+  text-align: center;
+  min-height: 90vh; /* Full viewport height for immersion */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container for content control */
+.hero__container {
+  max-width: 1200px; /* Wider for modern look */
+  margin: 0 auto;
+  padding: 0 30px; /* More side padding */
+}
+
+.hero__title {
+  font-size: 4rem; /* Bold, large like farfly's tagline */
+  font-weight: 800; /* Extra bold for industrial strength */
+  line-height: 1.1;
+  margin-bottom: 30px;
+  letter-spacing: -1px;
+}
+
+.hero__subtitle {
+  font-size: 1.5rem; /* Clear and readable */
+  line-height: 1.7;
+  max-width: 900px;
+  margin: 0 auto 50px;
+  opacity: 0.9; /* Subtle fade for professionalism */
+}
+
+.hero__actions {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Button styles (add to styles/components/buttons.css if not there) */
+.btn {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn--primary {
+  background: #ffd700; /* Gold/yellow like navbar highlight */
+  color: #001f3f; /* Dark navy */
+}
+
+.btn--primary:hover {
+  background: #e6c200;
+}
+
+.btn--secondary {
+  background: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn--secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive – Mobile-first, like professional sites */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 160px 20px 120px;
+  }
+
+  .hero__title {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 140px 15px 100px;
+    min-height: 80vh;
+  }
+
+  .hero__title {
+    font-size: 2.8rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.25rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 2.4rem;
+  }
+}

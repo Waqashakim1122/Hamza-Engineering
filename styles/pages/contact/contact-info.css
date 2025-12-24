@@ -1,0 +1,47 @@
+/* ====================================
+   CONTACT INFO & MAP – Professional Layout
+   ==================================== */
+
+.contact-info {
+  background: #001f3f; /* Dark Navy for high-end feel */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  color: #ffffff;
+}
+
+.contact-info__title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffd700; /* Gold Title */
+  margin-bottom: 30px;
+}
+
+.contact-details p {
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-details strong {
+  color: #ffd700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.contact-map {
+  margin-top: 30px;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 250px;
+  border: 2px solid rgba(255, 215, 0, 0.3);
+}
+
+.contact-map iframe {
+  filter: grayscale(0.2) contrast(1.1); /* Slightly muted for professional look */
+}

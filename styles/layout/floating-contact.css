@@ -1,0 +1,191 @@
+/* ====================================
+   FLOATING CONTACT BAR – SIEHE Industry Style
+   ==================================== */
+
+.floating-contact-bar {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Individual Buttons */
+.contact-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.contact-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+.contact-btn:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Button Colors - Matching SIEHE */
+.contact-btn--phone {
+  background: #28a745;
+}
+
+.contact-btn--phone:hover {
+  background: #218838;
+}
+
+.contact-btn--whatsapp {
+  background: #25d366;
+}
+
+.contact-btn--whatsapp:hover {
+  background: #128c7e;
+}
+
+.contact-btn--email {
+  background: #dc3545;
+}
+
+.contact-btn--email:hover {
+  background: #c82333;
+}
+
+.contact-btn--contact {
+  background: #ffc107;
+  color: #212529;
+}
+
+.contact-btn--contact:hover {
+  background: #e0a800;
+  color: #212529;
+}
+
+/* Labels (Desktop Only) */
+.contact-label {
+  position: absolute;
+  right: 70px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.contact-btn:hover .contact-label {
+  opacity: 1;
+}
+
+/* Back to Top Button */
+.back-to-top-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  background: #ffc107;
+  color: #212529;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.back-to-top-btn:hover {
+  background: #ffb300;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(255, 193, 7, 0.4);
+}
+
+.back-to-top-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* Mobile View - Bottom Horizontal Bar */
+@media (max-width: 768px) {
+  .floating-contact-bar {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transform: none;
+    flex-direction: row;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 12px 20px;
+    justify-content: space-around;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    border-top: 1px solid #eee;
+  }
+
+  .contact-btn {
+    width: 56px;
+    height: 56px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Hide labels on mobile */
+  .contact-label {
+    display: none;
+  }
+
+  .back-to-top-btn {
+    right: 16px;
+    bottom: 80px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .back-to-top-btn svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-contact-bar {
+    padding: 10px 15px;
+  }
+
+  .contact-btn {
+    width: 50px;
+    height: 50px;
+  }
+
+  .contact-btn svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .contact-btn,
+  .back-to-top-btn {
+    transition: none;
+  }
+}
